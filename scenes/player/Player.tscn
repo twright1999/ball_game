@@ -6,7 +6,7 @@
 
 [sub_resource type="SphereMesh" id="SphereMesh_rh3xb"]
 
-[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1429850335]
+[node name="CharacterBody3D" type="RigidBody3D" unique_id=684110435]
 script = ExtResource("1_wr5hl")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2060189832]
@@ -17,3 +17,4 @@ mesh = SubResource("SphereMesh_rh3xb")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=1160195261]
 transform = Transform3D(1, 0, 0, 0, 0.79309636, 0.60909635, 0, -0.60909635, 0.79309636, 0, 3.1077025, 2.8009627)
+current = true
