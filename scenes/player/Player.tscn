@@ -13,6 +13,7 @@ roughness = 0.4
 
 [node name="RigidBody2D" type="RigidBody3D" unique_id=684110435]
 script = ExtResource("1_wr5hl")
+rolling_force = 50
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2060189832]
 shape = SubResource("SphereShape3D_eae6q")
