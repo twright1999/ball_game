@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="ball_game"
-run/main_scene="uid://cd2l8ai4km6qy"
+run/main_scene="uid://bn3b25c0us33a"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]

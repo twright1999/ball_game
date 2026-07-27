@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://hj5p1ypn0kv1"]
+[gd_scene format=3 uid="uid://doy25ocjt4v27"]
 
 [ext_resource type="Script" uid="uid://dcgkdb6shwb8j" path="res://scenes/player/player.gd" id="1_wr5hl"]
 [ext_resource type="Texture2D" uid="uid://8ayyuus7u223" path="res://assets/funny_ball.png" id="2_gfjak"]

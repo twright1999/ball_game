@@ -1,6 +1,6 @@
-[gd_scene format=3 uid="uid://cd2l8ai4km6qy"]
+[gd_scene format=3 uid="uid://bn3b25c0us33a"]
 
-[ext_resource type="PackedScene" uid="uid://hj5p1ypn0kv1" path="res://scenes/player/Player.tscn" id="1_nksj5"]
+[ext_resource type="PackedScene" uid="uid://doy25ocjt4v27" path="res://scenes/player/player.tscn" id="1_nksj5"]
 
 [sub_resource type="PhysicalSkyMaterial" id="PhysicalSkyMaterial_6q4g5"]
 
