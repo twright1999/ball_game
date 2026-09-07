@@ -25,5 +25,3 @@ func _physics_process(delta: float) -> void:
 		
 	if on_ground and Input.is_action_just_pressed("move_jump"):
 		linear_velocity.y += jump_force
-	
-	

@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dcgkdb6shwb8j" path="res://scenes/player/player.gd" id="1_wr5hl"]
 [ext_resource type="Texture2D" uid="uid://8ayyuus7u223" path="res://assets/funny_ball.png" id="2_gfjak"]
+[ext_resource type="Script" uid="uid://by3qfo6d44yfs" path="res://scenes/player/camera_rig.gd" id="3_4kuee"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_eae6q"]
 
@@ -31,7 +32,8 @@ material_override = SubResource("StandardMaterial3D_wr5hl")
 mesh = SubResource("SphereMesh_rh3xb")
 
 [node name="CameraRig" type="Marker3D" parent="." unique_id=726119345]
+script = ExtResource("3_4kuee")
 
 [node name="Camera3D" type="Camera3D" parent="CameraRig" unique_id=1160195261]
-transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 3, 3)
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 5.9991045, 5.247699)
 current = true
