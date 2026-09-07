@@ -1,6 +1,6 @@
 extends RigidBody3D
 
-@export var rolling_force = 400
+@export var rolling_force = 15
 @export var jump_force = 5
 var on_ground = true
 

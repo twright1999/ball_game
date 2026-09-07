@@ -26,6 +26,7 @@ size = Vector3(2.0019531, 0.0107421875, 2.0424805)
 environment = SubResource("Environment_eae6q")
 
 [node name="CharacterBody3D" parent="." unique_id=1429850335 instance=ExtResource("1_nksj5")]
+rolling_force = 15
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=966004869]
 transform = Transform3D(0.871711, -0.07444163, -0.48433298, 0.49002033, 0.13242626, 0.8615935, 4.845202e-09, -0.9883934, 0.15191534, -8.51229, 5.460972, 0)
