@@ -2,7 +2,7 @@ extends Marker3D
 
 @export var sensitivity = 0.005
 @export var min_pitch = -60.0
-@export var max_pitch = 10.0
+@export var max_pitch = 40.0
 
 var dragging = false
 var yaw = 0.0

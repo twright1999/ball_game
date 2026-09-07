@@ -11,12 +11,14 @@ sky_material = SubResource("PhysicalSkyMaterial_6q4g5")
 background_mode = 2
 sky = SubResource("Sky_rh3xb")
 
-[sub_resource type="CylinderMesh" id="CylinderMesh_eae6q"]
-
 [sub_resource type="PlaneMesh" id="PlaneMesh_rh3xb"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_eae6q"]
-size = Vector3(2.0019531, 0.064208984, 2.0424805)
+size = Vector3(2.0019531, 0.0107421875, 2.0424805)
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_eae6q"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_rh3xb"]
 
 [node name="Level" type="Node3D" unique_id=1425462353]
 
@@ -28,18 +30,55 @@ environment = SubResource("Environment_eae6q")
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=966004869]
 transform = Transform3D(0.871711, -0.07444163, -0.48433298, 0.49002033, 0.13242626, 0.8615935, 4.845202e-09, -0.9883934, 0.15191534, -8.51229, 5.460972, 0)
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1461484500]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.6168635, 0, -1.924978)
-mesh = SubResource("CylinderMesh_eae6q")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1204714544]
+[node name="Floor" type="StaticBody3D" parent="." unique_id=1204714544]
 transform = Transform3D(25, 0, 0, 0, 24.596817, 4.4717493, 0, -4.4717493, 24.596817, 0, -1.3950145, 0)
 collision_layer = 2
 collision_mask = 2
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="StaticBody3D" unique_id=1099881389]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Floor" unique_id=1099881389]
 mesh = SubResource("PlaneMesh_rh3xb")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=138096404]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.02709961)
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Floor" unique_id=138096404]
+transform = Transform3D(1, 0, 0, 0, 0.9999998, -4.4703484e-08, 0, 4.4703484e-08, 0.9999998, 0, 0, 0.027099608)
 shape = SubResource("BoxShape3D_eae6q")
+
+[node name="Cylinder" type="StaticBody3D" parent="." unique_id=215152294]
+transform = Transform3D(1, 0, 0, 0, 0.9999993, -0.0012901425, 0, 0.0012901425, 0.9999993, 0.77602196, -1.4875574, -4.2874737)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder" unique_id=1254812546]
+shape = SubResource("CylinderShape3D_eae6q")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cylinder" unique_id=149729679]
+mesh = SubResource("CylinderMesh_rh3xb")
+
+[node name="Cylinder2" type="StaticBody3D" parent="." unique_id=1135906027]
+transform = Transform3D(1, 0, 0, 0, 0.9999969, -0.0025802832, 0, 0.0025802832, 0.9999969, -4.2601166, -2.1250691, -8.5749445)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder2" unique_id=180631944]
+shape = SubResource("CylinderShape3D_eae6q")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cylinder2" unique_id=1021214486]
+mesh = SubResource("CylinderMesh_rh3xb")
+
+[node name="Cylinder3" type="StaticBody3D" parent="." unique_id=790605901]
+transform = Transform3D(1, 0, 0, 0, 0.99999285, -0.00387042, 0, 0.00387042, 0.99999285, -4.795205, -1.3689934, -5.3678856)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder3" unique_id=1173826203]
+shape = SubResource("CylinderShape3D_eae6q")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cylinder3" unique_id=1621852919]
+transform = Transform3D(1, 0, 0, 0, 0.99997276, 1.0244548e-08, 0, -1.0244548e-08, 0.99997276, 0, 0, 0)
+mesh = SubResource("CylinderMesh_rh3xb")
+
+[node name="Cylinder4" type="StaticBody3D" parent="." unique_id=1099030381]
+transform = Transform3D(1, 0, 0, 0, 0.9999871, -0.0051605506, 0, 0.0051605506, 0.9999871, 4.0538025, -2.0912402, -8.513952)
+collision_layer = 2
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cylinder4" unique_id=791677997]
+shape = SubResource("CylinderShape3D_eae6q")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Cylinder4" unique_id=774853513]
+mesh = SubResource("CylinderMesh_rh3xb")
